@@ -1,1 +1,4 @@
-Welcome to the providers-v1-docs wiki!
+Welcome to the Provider v1 API documentation!
+
+* [Authentication](./Authentication)
+* [Accounts](./Accounts)
