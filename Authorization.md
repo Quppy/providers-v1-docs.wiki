@@ -1,6 +1,6 @@
 # Overview
 
-[Account](/Accounts#account-object)
+[Account](./Accounts#account-object)
 
 Authorization is performed using a pair of public and private keys. The public key (providerId) is openly sent along with requests in the `X-Provider-Id` HTTP header. The private key (providerSecret) is used to sign requests, it must be stored securely and remain inaccessible to third parties.
 
