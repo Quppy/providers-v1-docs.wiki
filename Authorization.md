@@ -1,24 +1,4 @@
-# Responses
-
-All the API methods return the answer in JSON in the following format:
-
-```
-{
-    // (string, optional) Error code.
-    code,
-    // (object, optional) Result data.
-    data,
-    // (string, optional) Error message.
-    message
-}
-
-```
-
-The success is determined by the response HTTP code.
-
-# Authorization
-
-Application authorization is performed using a pair of public and private keys. The public key (providerId) is openly sent along with requests in the `X-Provider-Id` HTTP header. The private key (providerSecret) is used to sign requests, it must be stored securely and remain inaccessible to third parties.
+Authorization is performed using a pair of public and private keys. The public key (providerId) is openly sent along with requests in the `X-Provider-Id` HTTP header. The private key (providerSecret) is used to sign requests, it must be stored securely and remain inaccessible to third parties.
 
 Authorization involves 3 HTTP headers:
 
