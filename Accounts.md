@@ -10,7 +10,7 @@ In Quppy terminology, an account is a user's container for wallets.
 | ref                | string                                          | Account ID in the provider's system.   |
 | address            | [Address](#address) (optional)                  | Address. Only for verified account.    |
 | document           | [Document](#document) (optional)                | Document. Only for verified account.   |
-| email              | string (optional)                               | Email. Only for verified account.      |
+| email              | string                                          | Email.                                 |
 | firstName          | string (optional)                               | First name. Only for verified account. |
 | lastName           | string (optional)                               | Last name. Only for verified account.  |
 | verificationStatus | [VerificationStatus](#verification-status-enum) | Verification Status.                   |
