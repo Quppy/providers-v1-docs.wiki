@@ -1,1 +1,4 @@
-Welcome to the providers-v1-docs wiki!
+# Provider v1 API
+
+* [Authorization](./Authorization)
+* [Accounts](./Accounts)
