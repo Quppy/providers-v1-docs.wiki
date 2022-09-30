@@ -1,5 +1,6 @@
-Overview
----
+# Overview
+
+[Account](/Accounts#account-object)
 
 Authorization is performed using a pair of public and private keys. The public key (providerId) is openly sent along with requests in the `X-Provider-Id` HTTP header. The private key (providerSecret) is used to sign requests, it must be stored securely and remain inaccessible to third parties.
 
@@ -11,8 +12,7 @@ Authorization involves 3 HTTP headers:
 | X-Provider-Id | Provider ID.                    |                                                                                                                                                   |
 | X-Signature   | Request signature.              |                                                                                                                                                   |
 
-Signature
----
+# Signature
 
 The signature is calculated using the following formula:  
 `signature = SHA512(CONCAT(UPPER(providerId), date, UPPER(SHA512(providerSecret)), UPPER(requestBody)))`, where:
@@ -25,8 +25,7 @@ The signature is calculated using the following formula:
 *   providerSecret - provider secret (private key);
 *   requestBody - the request body or an empty string if absent.
 
-Example
----
+## Example
 
 Suppose we have the following parameters:
 
