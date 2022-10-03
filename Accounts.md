@@ -4,16 +4,35 @@ In Quppy terminology, an account is a user's container for wallets.
 
 # Account (object)
 
-| Field              | Type                                            | Description                            |
-|--------------------|-------------------------------------------------|----------------------------------------|
-| id                 | string                                          | Account ID.                            |
-| ref                | string                                          | Account ID in the provider's system.   |
-| address            | [Address](#address) (optional)                  | Address. Only for verified account.    |
-| document           | [Document](#document) (optional)                | Document. Only for verified account.   |
-| email              | string                                          | Email.                                 |
-| firstName          | string (optional)                               | First name. Only for verified account. |
-| lastName           | string (optional)                               | Last name. Only for verified account.  |
-| verificationStatus | [VerificationStatus](#verification-status-enum) | Verification Status.                   |
+| Field              | Type                                    | Description                                                                                 |
+|--------------------|-----------------------------------------|---------------------------------------------------------------------------------------------|
+| id                 | string                                  | Account ID.                                                                                 |
+| ref                | string                                  | Account ID in the provider's system.                                                        |
+| address            | [Address](#address-object) (optional)   | Address. Only for verified account.                                                         |
+| document           | [Document](#document-object) (optional) | Document. Only for verified account.                                                        |
+| email              | string                                  | Email.                                                                                      |
+| firstName          | string (optional)                       | First name. Only for verified account.                                                      |
+| lastName           | string (optional)                       | Last name. Only for verified account.                                                       |
+| verificationStatus | string                                  | Verification status. Can be: **none**, **processing**, **ok**, **retryRequired**, **fail**. |
+
+## Address (object)
+
+| Field       | Type   | Description                                                                          |
+|-------------|--------|--------------------------------------------------------------------------------------|
+| city        | string | City.                                                                                |
+| countryCode | string | Country code. [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) |
+| street      | string | Street.                                                                              |
+| zip         | string | ZIP code.                                                                            |
+
+## Document (object)
+
+| Field       | Type   | Description                                                                              |
+|-------------|--------|------------------------------------------------------------------------------------------|
+| countryCode | string | Country code. [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)     |
+| issuedBy    | string | Who issued the document.                                                                 |
+| issuedDate  | date   | Date of issue of the document.                                                           |
+| number      | string | Document number.                                                                         |
+| type        | string | Document type. Can be: **passport**, **idCard**, **driverLicense**, **residencePermit**. |
 
 # Get accounts (method)
 
