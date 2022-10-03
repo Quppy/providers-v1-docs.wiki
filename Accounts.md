@@ -21,18 +21,18 @@ GET /provider/v1/accounts?offset=0&take=100
 
 **Query params**
 
-| Param  | Type                           | Description                                               |
-|--------|--------------------------------|-----------------------------------------------------------|
-| offset | number (optional, default 0)   | The number of accounts to skip.                           |
-| take   | number (optional, default 100) | The number of accounts to take. The maximum value is 100. |
+| Param  | Type                           | Description                                   |
+|--------|--------------------------------|-----------------------------------------------|
+| offset | number (optional, default 0)   | The number to skip.                           |
+| take   | number (optional, default 100) | The number to take. The maximum value is 100. |
 
 **Result format**
 
-| Param      | Type                         | Description                   |
-|------------|------------------------------|-------------------------------|
-| items      | [Account](#account-object)[] | Accounts.                     |
-| hasMore    | bool                         | Are there more accounts.      |
-| totalCount | number                       | The total number of accounts. |
+| Param      | Type                         | Description       |
+|------------|------------------------------|-------------------|
+| items      | [Account](#account-object)[] |                   |
+| hasMore    | bool                         | Are there more.   |
+| totalCount | number                       | The total number. |
 
 # Get account (method)
 
