@@ -10,18 +10,6 @@
 | requisites   | [WalletRequisites](#wallet-requisites-object) | Requisites.                                                                                               |
 | type         | [WalletType](#wallet-type-enum)               | Wallet type.                                                                                              |
 
-# Wallet requisites (object)
-
-| Field        | Type                                          | Description                                                                                               |
-|--------------|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------|
-| id           | string                                        | Wallet ID.                                                                                                |
-| ref          | string                                        | Wallet ID in the provider's system.                                                                       |
-| balance      | number                                        | Wallet balance.                                                                                           |
-| currencyCode | string                                        | Currency code.                                                                                            |
-| isReady      | bool                                          | Wallet ready to use flag. For example, allocating iban when creating a fiat wallet may take a short time. |
-| requisites   | [WalletRequisites](#wallet-requisites-object) | Requisites.                                                                                               |
-| type         | [WalletType](#wallet-type-enum)               | Wallet type.                                                                                              |
-
 # Get wallets (method)
 
 GET /provider/v1/wallets?offset=0&take=100$accountId=[accountId]

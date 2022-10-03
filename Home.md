@@ -7,7 +7,7 @@ Welcome to the Provider v1 API documentation!
     * [Get account (method)](./Accounts#get-account-method)
     * [Create account (method)](./Accounts#create-account-method)
 * [Wallets](./Wallets)
-  * [Wallet (object)](./Accounts#account-object)
+  * [Wallet (object)](./Wallets#wallet-object)
   * [Get wallets (method)](./Wallets#get-wallets-method)
   * [Get wallet (method)](./Wallets#get-wallet-method)
   * [Create centralized wallet (method)](./Wallets#create-centralized-wallet-method)
