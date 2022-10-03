@@ -29,7 +29,7 @@
 
 # Get wallets (method)
 
-GET /provider/v1/wallets?offset=0&take=100$accountId=[accountId]
+GET /provider/v1/wallets?offset=0&take=100
 
 **Query params**
 

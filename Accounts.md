@@ -30,7 +30,7 @@ In Quppy terminology, an account is a user's container for wallets.
 |-------------|-------------------------------------|--------------------------------------------------------------------------------------|
 | countryCode | string                              | Country code. [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) |
 | issuedBy    | string                              | Who issued the document.                                                             |
-| issuedDate  | date                                | Date of issue of the document.                                                       |
+| issuedDate  | Date                                | Date of issue of the document.                                                       |
 | number      | string                              | Document number.                                                                     |
 | type        | [DocumentType](#document-type-enum) | Document type.                                                                       |
 
