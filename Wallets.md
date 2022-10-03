@@ -8,17 +8,24 @@
 | currencyCode | string                                        | Currency code.                                                                                            |
 | isReady      | bool                                          | Wallet ready to use flag. For example, allocating iban when creating a fiat wallet may take a short time. |
 | requisites   | [WalletRequisites](#wallet-requisites-object) | Requisites.                                                                                               |
-| type         | string                                        | Wallet type. Can be: **centralized**, **fiat**.                                                           |
+| type         | [WalletType](#wallet-type-enum)               | Wallet type.                                                                                              |
 
-# Wallet requisites (object)
+## Wallet type (enum)
 
-| Field         | Type   | Description                                      |
-|---------------|--------|--------------------------------------------------|
-| address       | string | Blockchain address. Only for centralized wallet. |
-| iban          | string | Only for fiat wallet.                            |
-| swiftCode     | string | Only for fiat wallet.                            |
-| accountNumber | string | Only for GBP wallet.                             |
-| sortCode      | string | Only for GBP wallet.                             |
+| Value | Description  |
+|-------|--------------|
+| 0     | Fiat.        |
+| 4     | Centralized. |
+
+## Wallet requisites (object)
+
+| Field         | Type    | Description                                      |
+|---------------|---------|--------------------------------------------------|
+| address       | string  | Blockchain address. Only for centralized wallet. |
+| iban          | string  | Only for fiat wallet.                            |
+| swiftCode     | string  | Only for fiat wallet.                            |
+| accountNumber | string  | Only for GBP wallet.                             |
+| sortCode      | string  | Only for GBP wallet.                             |
 
 # Get wallets (method)
 
