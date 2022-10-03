@@ -61,6 +61,8 @@ Returns [Wallet](#wallet-object).
 
 # Create centralized wallet (method)
 
+Successful account verification is required.
+
 POST /provider/v1/wallets/centralized
 
 **Request format**
@@ -75,6 +77,8 @@ POST /provider/v1/wallets/centralized
 Returns [Wallet](#wallet-object).
 
 # Create fiat wallet (method)
+
+Successful account verification is required.
 
 POST /provider/v1/wallets/fiat
 

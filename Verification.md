@@ -1,16 +1,4 @@
-﻿# Get verification data (method)
-
-GET /provider/v1/accounts/{accountId}/verification
-
-**Route params**
-
-| Param     | Type   | Description |
-|-----------|--------|-------------|
-| accountId | string | Account ID. |
-
-Returns [VerificationData](#verification-data-object).
-
-# Verification data (object)
+﻿# Verification data (object)
 
 | Field             | Type                                                                | Description                                                           |
 |-------------------|---------------------------------------------------------------------|-----------------------------------------------------------------------|
@@ -27,6 +15,18 @@ Returns [VerificationData](#verification-data-object).
 | 0     | None.          |
 | 1     | Processing.    |
 | 2     | Ok.            |
+
+# Get verification data (method)
+
+GET /provider/v1/accounts/{accountId}/verification
+
+**Route params**
+
+| Param     | Type   | Description |
+|-----------|--------|-------------|
+| accountId | string | Account ID. |
+
+Returns [VerificationData](#verification-data-object).
 
 # Verify account (method)
 
