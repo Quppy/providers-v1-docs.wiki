@@ -28,3 +28,4 @@ Welcome to the Provider v1 API documentation!
   * [Get exchange info (method)](./Exchanges#get-exchange-info-method)
   * [Request exchange (method)](./Exchanges#request-exchange-method)
   * [Confirm exchange (method)](./Exchanges#confirm-exchange-method)
+* [Webhooks](./Webhooks)
