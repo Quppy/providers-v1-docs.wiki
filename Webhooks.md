@@ -4,7 +4,7 @@ Quppy sends events to your webhook endpoint as part of a POST request with a JSO
 
 **Check request signature**
 
-Authentication of requests from Quppy works in exactly [the same way](/Authentication).
+Authentication of requests from Quppy works in exactly [the same way](./Authentication).
 
 **Check event object**
 
@@ -31,6 +31,6 @@ Depending on the field value **type** becomes:
 
 Inherited from [Event](#event-abstract-object).
 
-| Field   | Type                                | Description |
-|---------|-------------------------------------|-------------|
-| account | [Account](/Accounts#account-object) | Account.    |
+| Field   | Type                                 | Description |
+|---------|--------------------------------------|-------------|
+| account | [Account](./Accounts#account-object) | Account.    |
