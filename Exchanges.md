@@ -23,7 +23,7 @@ GET /exchanges/info
 
 # Get exchange info (method)
 
-GET /exchanges/info?sourceCurrencyCode=BTC&targetCurrencyCode=EUR
+GET /exchanges/exchange-info?sourceCurrencyCode=BTC&targetCurrencyCode=EUR
 
 **Query params**
 
