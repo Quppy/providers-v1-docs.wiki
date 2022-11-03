@@ -48,6 +48,7 @@ POST /exchanges
 
 | Param          | Type                              | Description                                                                                                         |
 |----------------|-----------------------------------|---------------------------------------------------------------------------------------------------------------------|
+| accountId      | string                            | Account ID.                                                                                                         |
 | amount         | number                            | Exchange amount.                                                                                                    |
 | sourceWalletId | string                            | Source wallet ID.                                                                                                   |
 | targetWalletId | string                            | Target wallet ID.                                                                                                   |

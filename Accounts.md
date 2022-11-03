@@ -65,6 +65,7 @@ GET /provider/v1/accounts?offset=0&take=100
 # Get account (method)
 
 GET /provider/v1/accounts/{accountId}
+GET /provider/v1/accounts/ref_{accountRef}
 
 **Route params**
 

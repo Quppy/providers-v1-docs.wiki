@@ -50,6 +50,7 @@ GET /provider/v1/wallets?offset=0&take=100
 # Get wallet (method)
 
 GET /provider/v1/wallets/{walletId}
+GET /provider/v1/wallets/ref_{walletRef}
 
 **Route params**
 
