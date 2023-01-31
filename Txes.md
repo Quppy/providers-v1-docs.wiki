@@ -26,14 +26,18 @@
 | 1     | Fiat.        |
 | 2     | Centralized. |
 
+# Tx request (object)
+
+| Field | Type   | Description             |
+|-------|--------|-------------------------|
+| id    | string | Transaction request ID. |
+| fee   | number | Transaction fee.        |
+
 <!-- Получатель -->
 
 # Payee (object)
 
-There are several recipient types. Recipien types depends on the field **type**:\
-1 - The sender acts as the recipient himself (means transfer using your verification data as the recipient’s data);\
-2 - Individual user;\
-3 - Corporate user.
+There are several types of payee. The type depends on the **type** field.
 
 ## Self payee (object)
 
@@ -130,13 +134,6 @@ GET /provider/v1/txes?offset=0&take=100
 | items      | [Tx](#tx-object)[] |                   |
 | hasMore    | bool               | Are there more.   |
 | totalCount | number             | The total number. |
-
-# Tx request (object)
-
-| Field | Type   | Description             |
-|-------|--------|-------------------------|
-| id    | string | Transaction request ID. |
-| fee   | number | Transaction fee.        |
 
 # Request centralized tx (method)
 
