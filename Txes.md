@@ -26,6 +26,38 @@
 | 1     | Fiat.        |
 | 2     | Centralized. |
 
+<!-- Получатель -->
+
+# Payee (object)
+
+There are several recipient types. Recipien types depends on the field **type**:\
+1 - The sender acts as the recipient himself (means transfer using your verification data as the recipient’s data);\
+2 - Individual user;\
+3 - Corporate user.
+
+## Self payee (object)
+
+When the payee is the sender himself. The account's verification data is used as the payee data.
+
+| Field | Type   | Description |
+|-------|--------|-------------|
+| type  | number | Always 1.   |
+
+## Individual payee (object)
+
+| Field     | Type   | Description |
+|-----------|--------|-------------|
+| type      | number | Always 2.   |
+| firstName | string | First name. |
+| lastName  | string | Last name.  |
+
+## Corporate payee (object)
+
+| Field | Type   | Description |
+|-------|--------|-------------|
+| type  | number | Always 3.   |
+| name  | string | Name.       |
+
 <!-- Реквизиты -->
 
 # Requisites (object)
@@ -69,38 +101,6 @@ There are several types of requisites. The type depends on the **transferMethod*
 | transferMethod | number            | Always 6.   |
 | iban           | string            | IBAN.       |
 | swiftCode      | string (optional) | SWIFT code. |
-
-<!-- Получатель -->
-
-# Payee (object)
-
-There are several recipient types. Recipien types depends on the field **type**:\
-1 - The sender acts as the recipient himself (means transfer using your verification data as the recipient’s data);\
-2 - Individual user;\
-3 - Corporate user.
-
-## Self payee (object)
-
-When the payee is the sender himself. The account's verification data is used as the payee data.
-
-| Field | Type   | Description |
-|-------|--------|-------------|
-| type  | number | Always 1.   |
-
-## Individual payee (object)
-
-| Field     | Type   | Description |
-|-----------|--------|-------------|
-| type      | number | Always 2.   |
-| firstName | string | First name. |
-| lastName  | string | Last name.  |
-
-## Corporate payee (object)
-
-| Field | Type   | Description |
-|-------|--------|-------------|
-| type  | number | Always 3.   |
-| name  | string | Name.       |
 
 # Fiat tx request info (object)
 

@@ -20,6 +20,7 @@ Welcome to the Provider v1 API documentation!
   * [Tx (object)](./Txes#tx-object)
   * [Payee (object)](./Txes#payee-object)
   * [Requisites (object)](./Txes#requisites-object)
+  * [Fiat tx request info (object)](./Txes#fiat-tx-request-info-object)
   * [Get txes (method)](./Txes#get-txes-method)
   * [Request centralized tx (method)](./Txes#request-centralized-tx-method)
   * [Get fiat tx request info (method)](./Txes/#get-fiat-tx-request-info-method)
